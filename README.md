@@ -1,17 +1,75 @@
-# meal_recipes
+# Meal Recipes
 
-Flutter application for displaying food recipes using TheMealDB API
+Flutter апликација за прегледување и пребарување рецепти за храна, со користење на [TheMealDB API](https://www.themealdb.com/api.php).
 
-## Getting Started
+## Опис на апликацијата
 
-This project is a starting point for a Flutter application.
+Апликацијата им овозможува на корисниците да прегледуваат различни категории на храна, да пребаруваат рецепти, да ги разгледуваат потребните состојки и инструкциите за подготовка, како и да откриваат случајни рецепти.
 
-A few resources to get you started if this is your first Flutter project:
+## Функционалности
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Прикажување на сите категории на храна со слики и кратки описи.
+- Пребарување категории на храна.
+- Прикажување рецепти според избраната категорија.
+- Пребарување рецепти во рамките на избраната категорија.
+- Прикажување детали за секој рецепт, вклучувајќи слика, состојки и инструкции за подготовка.
+- Отворање YouTube видео за рецепти за кои е достапно.
+- Прикажување случаен рецепт со посебно копче.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Користени технологии
+
+- Flutter
+- Dart
+- TheMealDB API
+- HTTP пакет за комуникација со API
+- URL Launcher за отворање надворешни линкови
+
+## Структура на проектот
+
+Проектот е организиран во неколку главни папки во рамките на `lib/`, со цел кодот да биде прегледен и полесен за одржување.
+
+- `models/` – содржи модели за категориите и рецептите.
+- `screens/` – ги содржи екраните на апликацијата.
+- `services/` – содржи функции за комуникација со TheMealDB API.
+- `widgets/` – содржи повторно употребливи UI компоненти.
+
+Главните датотеки се:
+
+- `main.dart` – почетна точка на апликацијата.
+- `category.dart` и `meal.dart` – модели за податоците.
+- `categories_screen.dart` – екран за прикажување категории.
+- `meals_screen.dart` – екран за прикажување рецепти.
+- `recipe_detail_screen.dart` – екран со детали за рецептот.
+- `meal_service.dart` – комуникација со API.
+- `category_card.dart` и `meal_card.dart` – компоненти за прикажување категории и рецепти.
+
+## Screenshots
+
+### Категории на храна
+<img width="1000" height="1020" alt="Categories" src="https://github.com/user-attachments/assets/b00b347b-25b4-4230-b798-45f97cbb5fe1" />
+
+
+### Рецепти во избрана категорија
+<img width="1917" height="1020" alt="Meals" src="https://github.com/user-attachments/assets/cd305684-92ef-4289-8989-b15492f366bf" />
+
+
+### Детали за рецепт
+
+<img width="1917" height="907" alt="Recipe_2" src="https://github.com/user-attachments/assets/c9f64981-6273-4c2e-8331-1590faf9782e" />
+<img width="1917" height="1020" alt="Recipe_1" src="https://github.com/user-attachments/assets/b0c98ce7-aaa8-4230-b259-733a6262209e" />
+
+
+## API
+
+За преземање на податоците за категориите и рецептите се користи [TheMealDB API](https://www.themealdb.com/api.php).
+
+## Инсталација и стартување
+
+1. Преземете го проектот од GitHub.
+2. Отворете го проектот во IDE.
+3. Извршете ја командата `flutter pub get` за преземање на потребните dependencies.
+4. Стартувајте ја апликацијата со командата `flutter run`.
+
+## Автор
+
+Андреј Дојчиноски 231032
