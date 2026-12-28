@@ -46,7 +46,7 @@ Flutter апликација за прегледување и пребарува
 ## Screenshots
 
 ### Категории на храна
-<img width="1000" height="1020" alt="Categories" src="https://github.com/user-attachments/assets/b00b347b-25b4-4230-b798-45f97cbb5fe1" />
+<img width="1917" height="1020" alt="Categories" src="https://github.com/user-attachments/assets/f5b202b3-a8c1-4982-a205-0c0676a390c7" />
 
 
 ### Рецепти во избрана категорија
@@ -57,6 +57,11 @@ Flutter апликација за прегледување и пребарува
 
 <img width="1917" height="907" alt="Recipe_2" src="https://github.com/user-attachments/assets/c9f64981-6273-4c2e-8331-1590faf9782e" />
 <img width="1917" height="1020" alt="Recipe_1" src="https://github.com/user-attachments/assets/b0c98ce7-aaa8-4230-b259-733a6262209e" />
+
+
+### Случаен рецепт
+<img width="1917" height="372" alt="Random_1" src="https://github.com/user-attachments/assets/308dc484-5d98-4425-9efd-62cef143dbe7" />
+<img width="1917" height="1017" alt="Random_2" src="https://github.com/user-attachments/assets/067c9b14-a4f4-4b7a-a07b-7d1824d97fba" />
 
 
 ## API
